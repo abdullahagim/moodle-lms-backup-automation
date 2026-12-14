@@ -3,7 +3,7 @@
 Linux sunucu üzerinde Moodle LMS kurulumu, rol tabanlı örnek ders ortamı (materyal, ödev, kısa sınav, notlandırma) ve Bash + MariaDB + Cron tabanlı otomatik yedekleme ile otomatik geri yükleme ve sistem kurtarma altyapısını içeren sistem yönetimi projesidir.
 
 ## Proje Yapısı
-- scripts/: yedekle.sh ile geriyukle.sh betikleri
+- scripts/: yedekle.sh , geriyukle.sh ve durumkontrol.sh betikleri
 - config/: Örnek crontab zamanlama satırı ve parolasız .my.cnf şablonu
 - docs/: Proje raporu, Prezi sunum PDF kopyası, iş ilanı incelemeleri ve bireysel katkı beyanları
 - assets/: Kurulum, ders ortamı ve test doğrulama ekran görüntüleri
