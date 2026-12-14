@@ -1,0 +1,1 @@
+0 2 * * * /scripts/yedekle.sh >> /var/log/moodle_yedek.log 2>&1

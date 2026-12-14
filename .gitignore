@@ -1,0 +1,12 @@
+*.tar.gz
+*.sql
+*.sql.gz
+yedekler/
+.env
+*.env
+.my.cnf
+config.php
+*.pem
+*.key
+.DS_Store
+Thumbs.db

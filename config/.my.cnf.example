@@ -1,0 +1,3 @@
+[mysqldump]
+user=moodleuser
+password=CHANGE_ME
