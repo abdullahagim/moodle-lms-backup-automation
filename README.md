@@ -9,6 +9,9 @@ Linux sunucu üzerinde Moodle LMS kurulumu, rol tabanlı örnek ders ortamı (ma
 - assets/: Kurulum, ders ortamı ve test doğrulama ekran görüntüleri
 
 ## Kullanım
+    # Sistem servisleri, disk alanı ve moodledata boyutunu kontrol etme
+    sudo /scripts/durumkontrol.sh
+    
     # Manuel yedek alma
     sudo /scripts/yedekle.sh
 
