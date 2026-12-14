@@ -1,6 +1,6 @@
 # Moodle Örnek Ders Ortamı ve Otomatik Yedekleme / Kurtarma Sistemi
 
-Linux sunucu üzerinde Moodle LMS kurulumu, rol tabanlı örnek ders ortamı (materyal, ödev, kısa sınav, notlandırma) ve Bash + MariaDB + Cron tabanlı otomatik yedekleme ile felaket kurtarma (disaster recovery) altyapısını içeren sistem yönetimi projesidir.
+Linux sunucu üzerinde Moodle LMS kurulumu, rol tabanlı örnek ders ortamı (materyal, ödev, kısa sınav, notlandırma) ve Bash + MariaDB + Cron tabanlı otomatik yedekleme ile otomatik geri yükleme ve sistem kurtarma altyapısını içeren sistem yönetimi projesidir.
 
 ## Proje Yapısı
 - scripts/: yedekle.sh (tam yedekleme ve eski yedek temizliği) ile geriyukle.sh (zaman damgalı onaylı geri yükleme) betikleri
